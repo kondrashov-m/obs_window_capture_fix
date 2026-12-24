@@ -29,3 +29,5 @@ My utility, **Window Capture FIX**, allows you to bypass this limitation. It cre
 11/02/25 When using version 1.0, there are problems with the image freezing, because the recorded windows go into sleep mode.
 
 12/02/25 The first build has been uploaded
+
+<div align="center"><img width="148" height="34" alt="logo" src="https://github.com/user-attachments/assets/1ecfceb6-0999-4955-b38c-b66cd067c2c3" /></div>
